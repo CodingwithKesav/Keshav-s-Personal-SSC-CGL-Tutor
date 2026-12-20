@@ -1,0 +1,32 @@
+{
+  "name": "My Personal SSC CGL Tutor",
+  "stack": [
+    "React",
+    "Vite",
+    "Firebase Authentication",
+    "Cloud Firestore",
+    "Firebase Functions",
+    "OpenAI API"
+  ],
+  "files": [
+    ".env.example",
+    ".gitignore",
+    "README.md",
+    "firebase.json",
+    "firestore.indexes.json",
+    "firestore.rules",
+    "functions/index.js",
+    "functions/package.json",
+    "index.html",
+    "package.json",
+    "src/data.js",
+    "src/firebase.js",
+    "src/main.jsx",
+    "src/style.css"
+  ],
+  "notes": [
+    "Owner email must be configured before deployment.",
+    "OpenAI API key is stored only as a Firebase Function secret.",
+    "Starter question bank is illustrative and not a complete official SSC CGL bank."
+  ]
+}
